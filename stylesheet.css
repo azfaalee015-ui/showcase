@@ -5,6 +5,43 @@ body {
     font-family: "Montserrat", sans-serif;
 
 }
+.navbar {
+    background-color: #121314;
+    color: white;
+    top: 0;
+    width: 100%;
+    display: flex;
+    align-content: center;
+    border-style: none none solid none;
+    justify-content: flex-end;
+    
+}
+.navbar a {
+    display: inline-block;
+    color: white;
+    padding: 12px 15px;
+    text-decoration: none;
+    font-size: 14px;
+
+}
+li {
+    align-self: center;
+
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+
+}
+.search-box {
+    flex-grow: 1;
+    margin: 0;
+    padding: 0px;
+    border-radius: 8px;
+
+}
 h1 {
     text-align: center;
 
@@ -29,12 +66,15 @@ p {
     border-radius: 4px;
     font-family: "Pinyon Script", cursive;
     color: white;
-    width: 700px;
-    height: fit-content;
-    margin: 10px;
+    width: 1200px;
+    height: 200;
+    margin: 10px auto;
     padding: 10px;
 
 }
 footer {
     border-top: white solid;
+    margin: 10px auto;
+    padding: 10px;
+    
 }
