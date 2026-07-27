@@ -6,7 +6,7 @@ body {
 
 }
 .navbar {
-    background-color: #121314;
+    background-color: #1e1f20;
     color: white;
     top: 0;
     width: 100%;
@@ -14,6 +14,7 @@ body {
     align-content: center;
     border-style: none none solid none;
     justify-content: flex-end;
+    position: sticky;
     
 }
 .navbar a {
@@ -59,22 +60,27 @@ h3 {
 }
 h2 {
     text-align: center;
+    text-decoration: underline dashed;
 
 }
 p {
     border-style: dashed;
-    border-radius: 4px;
+    border-radius: 20px;
     font-family: "Pinyon Script", cursive;
     color: white;
+    text-align: justify;
     width: 1200px;
     height: 200;
     margin: 10px auto;
     padding: 10px;
+    margin-bottom: 25px
 
 }
 footer {
     border-top: white solid;
     margin: 10px auto;
     padding: 10px;
+    display: flex;
+    justify-content: center;
     
 }
