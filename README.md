@@ -1,2 +1,2 @@
 # showcase
-A repository to highlight my best projects and technical experiments.
+I've put my best programming work in this repo to showcase.
